@@ -1,0 +1,134 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #f0f2f5, #ffffff);
+    padding: 40px;
+    color: #333;
+}
+
+/* CARD UMUM */
+.card {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 3s ease, box-shadow 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* JUDUL */
+h2 {
+    color: #b30000;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* PARAGRAF */
+p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* LIST */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+/* PROFILE SECTION */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* FOTO PROFIL */
+.profile-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #b30000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* TEKS PROFIL */
+.profile-text p {
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE (HP) */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profile-img {
+        margin-bottom: 15px;
+    }
+}
+/* NAVBAR */
+.navbar {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    padding: 15px 30px;
+    background-color: #b30000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.nav-logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MENU */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 5px;
+    transition: 3s;
+}
+
+.nav-menu a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* MENU AKTIF */
+.nav-menu .active {
+    border-bottom: 2px solid white;
+    font-weight: bold;
+}

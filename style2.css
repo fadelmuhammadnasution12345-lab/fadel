@@ -1,0 +1,118 @@
+/* AKSEN GARIS ATAS CARD */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #b30000, #ff6b6b);
+}
+
+/* ICON TEKS KECIL */
+.card h2::before {
+    content: "💊 ";
+}
+
+/* PROGRESS BAR SKILL */
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill span {
+    font-weight: bold;
+}
+
+.bar {
+    width: 100%;
+    background-color: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+.bar-fill {
+    height: 10px;
+    background: linear-gradient(90deg, #b30000, #ff6b6b);
+    border-radius: 20px;
+}
+
+/* TAG / BADGE */
+.badge {
+    display: inline-block;
+    background-color: #ffe5e5;
+    color: #b30000;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin: 5px 5px 0 0;
+}
+
+/* ANIMASI MASUK */
+.card {
+    animation: fadeUp 0.7s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #b30000;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.nav-logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MENU */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 5px;
+}
+
+/* HOVER */
+.nav-menu li a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* MENU AKTIF */
+.nav-menu .active {
+    border-bottom: 2px solid white;
+    font-weight: bold;
+}
+
